@@ -1,0 +1,15 @@
+.app {
+  text-align: center;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.5em;
+  margin: 20px 0;
+}
+
+.game-canvas {
+  border: 1px solid black;
+  background: #f0f0f0;
+}
